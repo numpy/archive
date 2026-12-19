@@ -6,7 +6,7 @@ Every event announcement must contain the following information:
 - a link to the virtual event (Zoom, Google Meet, etc.),
 - a link to the event agenda.
 
-**NumPy Newcomers Hour - regular meeting**
+**NumPy New Contributors' Hour - regular meeting**
 
 1. Post an announcement on the NumPy mailing list.</br>
 *Example:* https://mail.python.org/archives/list/numpy-discussion@python.org/message/PYRNJ6IVOVFB347HBLUBKTQL653QL2ZD/
@@ -18,7 +18,7 @@ on the mailing list (mainly to protect the Zoom link).</br>
 *Example:* https://numpy-team.slack.com/archives/CSH99M19C/p1652837439103709
 
 
-**NumPy Newcomers Hour - presentation by a guest speaker**
+**NumPy New Controbutors' Hour - presentation by a guest speaker**
 
 1. Create an announcement poster with Canva (use the template: https://www.canva.com/design/DAFCOSVXdZA/2MQ6LylKGJQWTyKG7qlX0A/view).
 2. Post an announcement on the NumPy mailing list.</br> 
